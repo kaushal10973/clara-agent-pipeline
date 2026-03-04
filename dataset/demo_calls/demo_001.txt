@@ -1,0 +1,12 @@
+Company name is ABC Fire Protection.
+
+We handle fire alarm inspection and sprinkler repair.
+
+Our business hours are Monday to Friday 8 AM to 5 PM EST.
+
+If there is an emergency like sprinkler leak or fire alarm activation,
+the call should go immediately to the dispatch phone.
+
+If transfer fails after 60 seconds dispatch should be notified.
+
+Office address is 1200 Fire Lane Dallas Texas.

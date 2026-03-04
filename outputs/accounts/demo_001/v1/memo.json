@@ -1,0 +1,23 @@
+{
+    "account_id": "demo_001",
+    "company_name": null,
+    "business_hours": {},
+    "office_address": null,
+    "services_supported": [
+        "fire alarm service",
+        "sprinkler repair"
+    ],
+    "emergency_definition": [
+        "sprinkler leak",
+        "fire alarm activation"
+    ],
+    "emergency_routing_rules": {},
+    "non_emergency_routing_rules": {},
+    "call_transfer_rules": {
+        "timeout_seconds": 60,
+        "fallback": "notify dispatch"
+    },
+    "integration_constraints": [],
+    "questions_or_unknowns": [],
+    "notes": "generated from demo call"
+}

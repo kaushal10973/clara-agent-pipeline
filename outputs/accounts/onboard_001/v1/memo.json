@@ -1,0 +1,19 @@
+{
+    "account_id": "onboard_001",
+    "company_name": null,
+    "business_hours": {},
+    "office_address": null,
+    "services_supported": [
+        "sprinkler repair"
+    ],
+    "emergency_definition": [],
+    "emergency_routing_rules": {},
+    "non_emergency_routing_rules": {},
+    "call_transfer_rules": {
+        "timeout_seconds": 60,
+        "fallback": "notify dispatch"
+    },
+    "integration_constraints": [],
+    "questions_or_unknowns": [],
+    "notes": "generated from demo call"
+}

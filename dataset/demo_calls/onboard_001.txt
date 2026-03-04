@@ -1,0 +1,8 @@
+During onboarding the client confirmed business hours are
+Monday to Friday 7 AM to 6 PM EST.
+
+Emergency calls must transfer to dispatch immediately.
+
+Non emergency extinguisher inspections can be scheduled next business day.
+
+Never create sprinkler jobs in ServiceTrade.
